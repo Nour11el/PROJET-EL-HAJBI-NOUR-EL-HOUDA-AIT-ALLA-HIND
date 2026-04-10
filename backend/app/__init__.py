@@ -1,0 +1,1 @@
+"""API Présence Étudiants — FastAPI."""
